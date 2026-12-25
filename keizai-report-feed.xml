@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>経済レポート 朝7分</title>
+<link>https://muse.ai/podcasts/feed/1479172791936945/b1614c00-6f8b-495d-9f82-eb4e9fd5a0a3</link>
+<language>ja</language>
+<description>大学生・若手社会人のための朝の経済ラジオ。経済レポート.COMの新着から、重要度の高い4本と意外な1本を、ニュースとして7分で紹介する番組です。経営者・投資家の基準で、なぜ起きたかまで深掘りします。</description>
+<itunes:author>経済レポート朝7分編集部</itunes:author>
+<itunes:owner>
+<itunes:name>経済レポート朝7分編集部</itunes:name>
+<itunes:email>ktomoyuki0227@gmail.com</itunes:email>
+</itunes:owner>
+<itunes:summary>大学生・若手社会人のための朝の経済ラジオ。経済レポート.COMの新着から、重要度の高い4本と意外な1本を、ニュースとして7分で紹介する番組です。経営者・投資家の基準で、なぜ起きたかまで深掘りします。</itunes:summary>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://drive.google.com/uc?export=download&amp;id=1dC5AGnTFfHhqUqfKcdzidYBmizjXw3Dy"/>
+<itunes:category text="Business">
+<itunes:category text="Investing"/>
+</itunes:category>
+<item>
+<title>12月25日 経済レポート｜日銀1.5％と転職求人倍率</title>
+<description>大学生・若手社会人のための朝の経済ラジオ。経済レポート.COMの新着から毎日5本を、ニュースとして7分で。2026年12月25日分：①日銀政策金利1.5％へ引き上げ（三菱総合研究所）②NVIDIA問題はAIブームの転換点か（SVPジャパン）③AI技術の利用と消費者問題（内閣府）④doda転職求人倍率3.09倍（パーソルキャリア）⑤ダヴィド・リスナールとフランス大統領選（地経学研究所）</description>
+<pubDate>Thu, 25 Dec 2026 08:30:00 +0900</pubDate>
+<enclosure url="https://muse.ai/podcasts/media/1479172791936945/b1614c00-6f8b-495d-9f82-eb4e9fd5a0a3/ep-f8cf4a90-c559-4505-93c6-b854bed81966.mp3" length="7081700" type="audio/mpeg"/>
+<guid isPermaLink="false">ep-f8cf4a90-c559-4505-93c6-b854bed81966</guid>
+<itunes:duration>441</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>
